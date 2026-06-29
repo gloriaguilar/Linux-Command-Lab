@@ -178,14 +178,3 @@ system_report.txt
 
 ---
 
-## Final Challenge
-
-Complete all previous modules without referencing your notes.
-
-If you can complete every challenge successfully, you've built a solid foundation in Linux system administration.
-
----
-
-## References
-
-Review the previous modules as needed to complete each challenge.
